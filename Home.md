@@ -13,6 +13,9 @@ cd ~/somewhere/over/the/rainbow/ituro
 # Install virtualenv
 virtualenv .
 
+# Activate virtual environment
+source bin/activate
+
 # Install dependencies
 pip install -r requirements/common.txt
 pip install -r requirements/develop.txt
